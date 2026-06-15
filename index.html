@@ -2,58 +2,175 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Резюме студента Холмса Ш. группы 25ИВ1бзи</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме студента Холмса Ш.У. группы 25ИВ1бзи</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #eef2f5;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            padding: 30px 15px;
+        }
+        .resume {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 25px 30px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+        .title h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .title p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 30px;
+        }
+        section {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #e0e7ed;
+            padding-bottom: 15px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        ul, .info-grid {
+            list-style: none;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px,1fr));
+            gap: 10px;
+        }
+        .info-grid li strong {
+            display: inline-block;
+            width: 140px;
+        }
+        footer {
+            text-align: center;
+            background: #f8fafc;
+            padding: 15px;
+            color: #5a6e7c;
+            font-size: 0.85rem;
+            border-top: 1px solid #e0e7ed;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 700px) {
+            .header { flex-direction: column; text-align: center; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
-
-    <header>
-        <h1>Резюме студента</h1>
-        <h2>Холмс Шерлок Уильям</h2>
-        <img src="photo.jpg" alt="Фотография Шерлока Холмса "width="200" height="200">
-    </header>
-
-    <main>
+<div class="resume">
+    <div class="header">
+        <img src="photo.jpg" alt="Фото Шерлока Холмса" class="photo" width="200" height="200">
+        <div class="title">
+            <h1>Холмс Шерлок Уильям</h1>
+            <p>Студент 1 курса, группа 25ИВ1бзи</p>
+            <p>Направление: 09.03.01 Информатика и вычислительная техника</p>
+        </div>
+    </div>
+    <div class="content">
         <section>
-            <h3>Личные данные</h3>
-            <ul>
-                <li><strong>Дата рождения:</strong> 6 января 1994 г.</li>
+            <h2>Основные сведения</h2>
+            <ul class="info-grid">
+                <li><strong>Дата рождения:</strong> 06.01.1994</li>
                 <li><strong>Семейное положение:</strong> холост</li>
-                <li><strong>Учебная группа в ПензГТУ:</strong> 25ИВ1бзи</li>
+                <li><strong>Группа в ПензГТУ:</strong> 25ИВ1бзи</li>
+                <li><strong>Контактный телефон:</strong> +7 (900) 221-12-12</li>
+                <li><strong>E‑mail:</strong> s.holmes@student.penzgtu.ru</li>
+                <li><strong>VK:</strong> <a href="https://vk.com" target="_blank">vk.com</a></li>
             </ul>
         </section>
 
         <section>
-            <h3>Образование</h3>
-            <p>Пензенский государственный технологический университет (ПензГТУ), факультет заочного обучения, специальность «Информатика и вычислительная техника», год окончания: 2028 г.</p>
-        </section>
-
-        <section>
-            <h3>Профессиональный опыт и навыки</h3>
+            <h2>Образование</h2>
             <ul>
-                <li><strong>Место работы:</strong> Частное сыскное агентство на Бейкер-стрит (стажер).</li>
-                <li><strong>Должность:</strong> Младший детектив-консультант.</li>
-                <li><strong>Обязанности:</strong> Анализ текстовых логов, дедуктивный анализ структуры баз данных, поиск уязвимостей веб-страниц.</li>
-                <li><strong>Разработки:</strong> Создание алгоритма автоматического распознавания 140 сортов табачного пепла по фотографии на языке JavaScript.</li>
+                <li><strong>2012 – 2023</strong> – Базовое среднее образование (аттестат с отличием).</li>
+                <li><strong>2025 – (по н.в.)</strong> – Пензенский государственный технологический университет, факультет заочного обучения, направление «Информатика и вычислительная техника».</li>
             </ul>
         </section>
 
         <section>
-            <h3>Дополнительные сведения</h3>
+            <h2>Профессиональный опыт</h2>
             <ul>
-                <li><strong>Знание иностранного языка:</strong> английский (Родной), латынь (базовый).</li>
-                <li><strong>Сведения о наградах и поощрениях:</strong> Благодарность от Скотленд-Ярда за оптимизацию алгоритмов поиска.</li>
-                <li><strong>Увлечения:</strong> Игра на скрипке, химические эксперименты, бокс.</li>
+                <li><strong>2024 – настоящее время</strong> – Аналитик данных в частном исследовательском агентстве. Обязанности: дедуктивный анализ логов, поиск скрытых закономерностей в больших массивах неструктурированных данных, расследование инцидентов информационной безопасности.</li>
+                <li><strong>2023 – 2024</strong> – Разработчик-фрилансер: проектирование и оптимизация поисковых алгоритмов, автоматизация аналитических процессов.</li>
             </ul>
         </section>
 
         <section>
-            <h3>Контакты</h3>
+            <h2>Знание иностранных языков</h2>
             <ul>
-                <li><strong>E-mail:</strong> sherlock.holmes.221b@mail.ru</li>
-                <li><strong>VK:</strong> ://vk.com</li>
+                <li><strong>Английский</strong> – родной (свободное владение).</li>
+                <li><strong>Русский</strong> – свободное владение, чтение технической документации.</li>
             </ul>
         </section>
-    </main>
 
+        <section>
+            <h2>Награды и поощрения</h2>
+            <ul>
+                <li>Благодарность от международных ведомств за успешное расследование крупных инцидентов в сфере кибербезопасности.</li>
+                <li>Почётные грамоты за успехи в научно-исследовательской деятельности.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Увлечения и навыки</h2>
+            <ul>
+                <li>Применение методов математической логики и дедукции в программировании.</li>
+                <li>Разработка pet-проектов на JS для автоматического распознавания 140 сортов табачного пепла.</li>
+                <li><strong>Уникальный навык:</strong> Могу вычислить автора чужого кода по стилю расстановки отступов и пробелов.</li>
+                <li>Музыка (игра на скрипке), шахматы.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Прочее</h2>
+            <ul>
+                <li>Уверенный пользователь ПК (Windows, Linux), опыт работы с СУБД.</li>
+                <li>Высокая стрессоустойчивость, аналитический склад ума, внимание к деталям.</li>
+            </ul>
+        </section>
+    </div>
+    <footer>
+        © 2026 Шерлок Холмс
+    </footer>
+</div>
 </body>
-</html>
